@@ -1,0 +1,10 @@
+Var1,Var2,rho,p_value,sig,n
+THI_R1,EE,0.596,0.0017,**,25
+THI_R1,BER,0.566,0.0032,**,25
+THI_R1,BST_mean,0.808,0.0,***,25
+THI_R1,mean_flow_before,-0.591,0.0048,**,21
+THI_R1,entry_reactivity_index,0.518,0.0161,*,21
+BST_mean,EE,0.548,0.0045,**,25
+BST_mean,mean_flow_before,-0.312,0.169,ns,21
+EE,mean_flow_before,-0.283,0.2136,ns,21
+EE,entropy_during,-0.165,0.4749,ns,21

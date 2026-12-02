@@ -1,0 +1,4 @@
+Variable,Room,Change_point_week,K_statistic,p_value,Mean_before,Mean_after
+EE,R1,19,94.0,0.0085,0.9933,0.9627
+Motion,R1,12,82.0,0.0313,0.4987,0.6091
+BER,R1,12,96.0,0.0067,15.9157,3.1934

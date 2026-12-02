@@ -1,0 +1,67 @@
+room,quantity,value
+Room 1,"r(ln duration, clip EE) raw",0.97
+Room 1,"r(ln duration, clip EE) length-normalized",0.373
+Room 1,"r(ln duration, clip EE) fixed-duration",0.351
+Room 1,"p, fixed-duration",0.0
+Room 5,"r(ln duration, clip EE) raw",0.787
+Room 5,"r(ln duration, clip EE) length-normalized",0.142
+Room 5,"r(ln duration, clip EE) fixed-duration",0.122
+Room 5,"p, fixed-duration",0.0368
+Room 1,"rho(week, EE) weeks 1-25 normalized",-0.6
+Room 1,"rho(week, EE) weeks 1-25 fixed",-0.578
+Room 1,"p rho(week, EE) weeks 1-25 fixed",0.0025
+Room 1,"rho(week, EE) weeks 5-25 normalized",-0.484
+Room 1,"rho(week, EE) weeks 5-25 fixed",-0.465
+Room 1,"p rho(week, EE) weeks 5-25 fixed",0.0337
+Room 1,"rho(weekly normalized, weekly fixed)",0.991
+Room 5,"rho(week, EE) weeks 1-25 normalized",-0.78
+Room 5,"rho(week, EE) weeks 1-25 fixed",-0.726
+Room 5,"p rho(week, EE) weeks 1-25 fixed",0.0
+Room 5,"rho(week, EE) weeks 5-25 normalized",-0.748
+Room 5,"rho(week, EE) weeks 5-25 fixed",-0.674
+Room 5,"p rho(week, EE) weeks 5-25 fixed",0.0008
+Room 5,"rho(weekly normalized, weekly fixed)",0.962
+R1-R5,offset raw (nats),0.9165
+R1-R5,offset % of R1 mean raw (nats),11.5
+R1-R5,offset % of R1 range raw (nats),49.0
+R1-R5,weeks R1 higher raw (nats),24.0
+R1-R5,offset length-normalized,0.0325
+R1-R5,offset % of R1 mean length-normalized,3.3
+R1-R5,offset % of R1 range length-normalized,50.0
+R1-R5,weeks R1 higher length-normalized,25.0
+R1-R5,offset fixed-duration (nats),0.2208
+R1-R5,offset % of R1 mean fixed-duration (nats),3.3
+R1-R5,offset % of R1 range fixed-duration (nats),50.0
+R1-R5,weeks R1 higher fixed-duration (nats),25.0
+R1-R5,"offset fixed-duration, /ln N",0.0325
+R1-R5,"offset % of R1 mean fixed-duration, /ln N",3.3
+R1-R5,"offset % of R1 range fixed-duration, /ln N",50.0
+R1-R5,"weeks R1 higher fixed-duration, /ln N",25.0
+Room 1,Spearman THI-EE length-normalized,0.596
+Room 1,Spearman p length-normalized,0.0017
+Room 1,Pearson THI-EE length-normalized,0.441
+Room 1,Pearson p length-normalized,0.0274
+Room 1,Spearman THI-EE fixed-duration,0.572
+Room 1,Spearman p fixed-duration,0.0028
+Room 1,Pearson THI-EE fixed-duration,0.433
+Room 1,Pearson p fixed-duration,0.0305
+Room 5,Spearman THI-EE length-normalized,0.675
+Room 5,Spearman p length-normalized,0.0002
+Room 5,Pearson THI-EE length-normalized,0.662
+Room 5,Pearson p length-normalized,0.0003
+Room 5,Spearman THI-EE fixed-duration,0.624
+Room 5,Spearman p fixed-duration,0.0009
+Room 5,Pearson THI-EE fixed-duration,0.701
+Room 5,Pearson p fixed-duration,0.0001
+Room 1,Pettitt week length-normalized,19.0
+Room 1,Pettitt K length-normalized,94.0
+Room 1,Pettitt p length-normalized,0.0085
+Room 1,Pettitt week fixed-duration,19.0
+Room 1,Pettitt K fixed-duration,94.0
+Room 1,Pettitt p fixed-duration,0.0085
+Room 5,Pettitt week length-normalized,17.0
+Room 5,Pettitt K length-normalized,98.0
+Room 5,Pettitt p length-normalized,0.0053
+Room 5,Pettitt week fixed-duration,17.0
+Room 5,Pettitt K fixed-duration,90.0
+Room 5,Pettitt p fixed-duration,0.0134

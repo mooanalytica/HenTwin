@@ -1,0 +1,7 @@
+Var1,Var2,rho,p_value,sig,n
+THI_R5,EE,0.675,0.0002,***,25
+THI_R5,BER,0.575,0.0026,**,25
+THI_R5,BST_mean,0.732,0.0,***,25
+BST_mean,EE,0.612,0.0011,**,25
+BST_mean,BER,0.329,0.108,ns,25
+EE,BER,0.35,0.0863,ns,25

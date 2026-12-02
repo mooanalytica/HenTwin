@@ -1,0 +1,5 @@
+Relationship,Room1_rho,Room1_p,Room5_rho,Room5_p
+THI vs EE,0.596,0.002,0.675,0.000
+THI vs BER,0.566,0.003,0.575,0.003
+THI vs BST,0.808,<0.0001,0.732,<0.0001
+BST vs EE,0.548,0.005,0.612,0.001
